@@ -1,0 +1,6 @@
+@consumindo_api_cep_HostAddress = http://localhost:5181
+
+GET {{consumindo_api_cep_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
